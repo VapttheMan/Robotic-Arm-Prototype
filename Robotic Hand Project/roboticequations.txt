@@ -1,0 +1,3 @@
+"pinsize" = 2.50
+"pindepth" = 7
+
